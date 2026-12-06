@@ -24,13 +24,22 @@ Projenin yazılım yaşam döngüsü, gereksinim mühendisliği, mimari tasarım
 
 ## Nasıl Kurulur?
 
-### Gereksinimler
+### 1. Hazır Windows Paketi ile Hızlı Çalıştırma (Önerilen)
+1. Bu deponun **Releases** bölümünden `Space-Mission-Ground-Station-Windows.zip` dosyasını indirin.
+2. ZIP dosyasının tamamını bir klasöre çıkarın (`Unity3D` klasörü `SpaceMissionGroundStation.exe` ile aynı klasörde kalmalıdır).
+3. `SpaceMissionGroundStation.exe` dosyasını çalıştırın ve **Simülasyonu başlat** düğmesine tıklayın. İlk açılışta Unity 3B dijital ikiz modeli otomatik olarak yüklenir.
+
+*(Hazır paketle çalıştırmak için Visual Studio, Unity Editor veya fiziksel donanım gerekmez; Windows'ta .NET Framework 4.7.2 veya üzeri yeterlidir.)*
+
+### 2. Kaynaktan Derleme (Geliştiriciler İçin)
+
+#### Gereksinimler
 - **İşletim Sistemi:** Windows 10 / 11 (x64)
 - **Çalıştırma Ortamı:** .NET Framework 4.7.2 veya üzeri
-- **Kaynaktan Derleme İçin:** Visual Studio 2022 (".NET masaüstü geliştirme" iş yükü ile)
+- **Derleme İçin:** Visual Studio 2022 (".NET masaüstü geliştirme" iş yükü ile)
 - **3B Dijital İkiz (Opsiyonel / Derleme İçin):** Unity **2022.2.21f1**
 
-### Kurulum Adımları (Kaynaktan Derleme)
+#### Kurulum Adımları
 1. Bu depoyu bilgisayarınıza klonlayın veya ZIP olarak indirip çıkarın:
    ```bash
    git clone https://github.com/kubraoykum/Space-Mission-Ground-Station.git
@@ -38,9 +47,7 @@ Projenin yazılım yaşam döngüsü, gereksinim mühendisliği, mimari tasarım
 2. Proje klasöründeki `SpaceMissionGroundStation.sln` dosyasını **Visual Studio** ile açın.
 3. NuGet paketlerinin otomatik geri yüklenmesini bekleyin (gerekirse **Çözüm Gezgini > NuGet Paketlerini Geri Yükle** seçeneğini kullanın).
 4. Üst menüden **Derle > Çözümü Derle (Build Solution)** adımıyla uygulamayı derleyin.
-5. *(Opsiyonel – 3B Dijital İkiz için)* `UnityProject` klasörünü **Unity 2022.2.21f1** ile açın ve `Assets/Scenes/Scene3D.unity` sahnesini **Windows x86-64** hedefi için `Unity3D/LunaTwin.exe` olarak derleyin. `Unity3D` klasörü uygulamanın `.exe` dosyasıyla aynı dizinde bulunmalıdır.
-
-*(Not: Simülasyon ve doğrulama testlerini çalıştırmak için fiziksel donanım veya Unity Editor kurulu olması zorunlu değildir.)*
+5. *(Opsiyonel – 3B Dijital İkiz için)* `UnityProject` klasörünü **Unity 2022.2.21f1** ile açın ve `Assets/Scenes/Scene3D.unity` sahnesini **Windows x86-64** hedefi için `Unity3D` klasörüne derleyin (veya Releases paketindeki `Unity3D` klasörünü derlenen `.exe` dosyasının yanına kopyalayın).
 
 ---
 
